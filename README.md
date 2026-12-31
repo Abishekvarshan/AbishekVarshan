@@ -21,8 +21,7 @@
 
 ### Stats
 <div align="center">
-<img height="160" src="https://github-readme-stats.vercel.app/api?username=Abishekvarshan&show_icons=true&theme=tokyonight&hide_border=true" alt="stats" />
-<img height="160" src="https://streak-stats.demolab.com?user=Abishekvarshan&theme=tokyonight&hide_border=true" alt="streak" />
+<img src="https://github.com/users/Abishekvarshan/contributions" alt="Abishekvarshan's GitHub contribution graph" />
 </div>
 
 ### Connect
