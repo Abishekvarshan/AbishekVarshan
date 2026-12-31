@@ -21,7 +21,8 @@
 
 ### Stats
 <div align="center">
-<img src="https://github.com/users/Abishekvarshan/contributions" alt="Abishekvarshan's GitHub contribution graph" />
+<img src="https://github-readme-stats.vercel.app/api?username=Abishekvarshan&show_icons=true&theme=github_dark&hide_border=true" alt="Abishekvarshan's GitHub stats" />
+<img src="https://ghchart.rshah.org/58a6ff/Abishekvarshan" alt="Abishekvarshan's GitHub contribution graph" />
 </div>
 
 ### Connect
