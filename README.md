@@ -21,8 +21,8 @@
 
 ### Stats
 <div align="center">
-<img src="https://github-readme-stats.vercel.app/api?username=Abishekvarshan&show_icons=true&theme=github_dark&hide_border=true" alt="Abishekvarshan's GitHub stats" />
-<img src="https://ghchart.rshah.org/58a6ff/Abishekvarshan" alt="Abishekvarshan's GitHub contribution graph" />
+<a href="https://github.com/Abishekvarshan?tab=followers"><img src="https://img.shields.io/github/followers/Abishekvarshan?style=for-the-badge&logo=github&label=Followers&color=00D8FF" alt="GitHub followers" /></a>
+<a href="https://github.com/Abishekvarshan?tab=repositories"><img src="https://img.shields.io/badge/Public%20Repositories-View%20All-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub repositories" /></a>
 </div>
 
 ### Connect
